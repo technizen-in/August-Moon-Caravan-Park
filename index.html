@@ -1,0 +1,1927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>August Moon Caravan Park | South Innisfail QLD</title>
+
+<meta name="description" content="August Moon Caravan Park in South Innisfail, Queensland. A relaxed tropical accommodation destination near the beautiful Cassowary Coast.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --green: #24594a;
+    --green-dark: #153b31;
+    --green-light: #6e927b;
+    --sand: #f5efe3;
+    --sand-dark: #e6dac5;
+    --orange: #d88643;
+    --orange-dark: #a85e2d;
+    --cream: #fffaf1;
+    --text: #29342e;
+    --muted: #69736d;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    background: var(--sand);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1180px, 92%);
+    margin: auto;
+}
+
+
+/* =====================================
+   POPUP
+===================================== */
+
+.website-popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 35, 28, .80);
+    backdrop-filter: blur(7px);
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.popup-card {
+    width: min(510px, 100%);
+    background: #fffdf8;
+    border-radius: 22px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 25px 80px rgba(0,0,0,.3);
+    animation: popupIn .45s ease;
+}
+
+@keyframes popupIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.popup-logo {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 18px;
+    background: var(--green);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.popup-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.popup-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.popup-card strong {
+    color: var(--green);
+}
+
+.popup-card a {
+    color: var(--green);
+    font-weight: 700;
+}
+
+.popup-btn {
+    display: inline-flex;
+    margin-top: 10px;
+    padding: 13px 25px;
+    background: var(--green);
+    color: white !important;
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+header {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 30;
+    color: white;
+}
+
+.navbar {
+    height: 84px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 44px;
+    height: 44px;
+    border: 2px solid rgba(255,255,255,.8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 21px;
+}
+
+.logo-text {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #f1c47d;
+}
+
+.nav-cta {
+    padding: 11px 18px;
+    background: white;
+    color: var(--green-dark) !important;
+    border-radius: 7px;
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.hero {
+    min-height: 820px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(17,52,41,.92),
+            rgba(17,52,41,.63),
+            rgba(17,52,41,.18)
+        ),
+        url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1900&q=85")
+        center/cover;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+    padding-top: 80px;
+}
+
+.hero-tag {
+    display: inline-flex;
+    border: 1px solid rgba(255,255,255,.45);
+    padding: 8px 15px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 1.7px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 23px;
+}
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(48px, 7vw, 86px);
+    line-height: 1.01;
+    margin-bottom: 24px;
+}
+
+.hero h1 span {
+    color: #efc46f;
+}
+
+.hero p {
+    max-width: 650px;
+    color: rgba(255,255,255,.88);
+    font-size: 18px;
+    line-height: 1.75;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-btn {
+    padding: 14px 23px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.hero-primary {
+    background: white;
+    color: var(--green-dark);
+}
+
+.hero-secondary {
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.5);
+    color: white;
+}
+
+
+/* =====================================
+   INTRO
+===================================== */
+
+.intro {
+    padding: 105px 0;
+    background: var(--cream);
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--green);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 13px;
+}
+
+.section-title {
+    font-family: "Playfair Display", serif;
+    color: var(--text);
+    font-size: clamp(36px, 5vw, 56px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.intro-text p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.intro-image {
+    height: 510px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 18px 18px 0 var(--sand-dark);
+}
+
+
+/* =====================================
+   STAY SECTION
+===================================== */
+
+.stay {
+    padding: 105px 0;
+    background: var(--green);
+    color: white;
+}
+
+.stay-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.stay-image {
+    height: 510px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.stay-content .section-title {
+    color: white;
+}
+
+.stay-content p {
+    color: #d7e1db;
+    margin-bottom: 18px;
+}
+
+.stay-highlight {
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(255,255,255,.07);
+    border-left: 3px solid #e9b966;
+    color: #e4ebe6;
+}
+
+
+/* =====================================
+   FEATURES
+===================================== */
+
+.features {
+    padding: 105px 0;
+    background: var(--sand);
+}
+
+.section-heading {
+    max-width: 720px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.feature-card {
+    background: rgba(255,255,255,.65);
+    border: 1px solid rgba(36,89,74,.09);
+    padding: 30px 22px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.feature-icon {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 17px;
+    background: var(--green);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.feature-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* =====================================
+   GALLERY
+===================================== */
+
+.gallery {
+    padding: 105px 0;
+    background: #fffdf7;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr .8fr;
+    grid-template-rows: 260px 260px;
+    gap: 16px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.gallery-item:first-child {
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    height: 100%;
+    object-fit: cover;
+    transition: .4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+
+/* =====================================
+   LOCAL AREA
+===================================== */
+
+.local {
+    padding: 105px 0;
+}
+
+.local-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.local-card {
+    position: relative;
+    height: 300px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.local-card img {
+    height: 100%;
+    object-fit: cover;
+    transition: .4s ease;
+}
+
+.local-card:hover img {
+    transform: scale(1.07);
+}
+
+.local-overlay {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 25px;
+    color: white;
+    background: linear-gradient(
+        transparent,
+        rgba(16,35,27,.92)
+    );
+}
+
+.local-overlay h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+}
+
+
+/* =====================================
+   CTA
+===================================== */
+
+.cta {
+    padding: 105px 20px;
+    text-align: center;
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(36,89,74,.91),
+            rgba(36,89,74,.91)
+        ),
+        url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+}
+
+.cta h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(40px, 6vw, 64px);
+    margin-bottom: 15px;
+}
+
+.cta p {
+    max-width: 680px;
+    margin: 0 auto 28px;
+    color: rgba(255,255,255,.86);
+}
+
+.cta-btn {
+    display: inline-flex;
+    padding: 14px 26px;
+    background: white;
+    color: var(--green-dark);
+    border-radius: 8px;
+    font-weight: 800;
+}
+
+
+/* =====================================
+   CONTACT
+===================================== */
+
+.contact {
+    padding: 105px 0;
+    background: var(--cream);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 45px;
+}
+
+.contact-info {
+    display: grid;
+    gap: 16px;
+}
+
+.contact-item {
+    background: white;
+    border: 1px solid #e5ddcf;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.contact-item small {
+    display: block;
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.contact-item p {
+    font-size: 14px;
+}
+
+.contact-item a {
+    color: var(--green);
+    font-weight: 700;
+}
+
+.map-container {
+    min-height: 460px;
+    border-radius: 17px;
+    overflow: hidden;
+    border: 1px solid #ddd4c5;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 460px;
+    border: 0;
+}
+
+
+/* =====================================
+   TECHNIZEN PROMO
+===================================== */
+
+.technizen-promo {
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #111827, #1f2937);
+    color: #ffffff;
+    text-align: center;
+}
+
+.promo-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.promo-label {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+    opacity: .75;
+}
+
+.promo-container h2 {
+    margin: 0 0 12px;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(36px, 6vw, 58px);
+    line-height: 1.1;
+}
+
+.promo-heading {
+    margin: 0 auto 18px;
+    font-size: clamp(20px, 3vw, 29px);
+    font-weight: 600;
+}
+
+.promo-description {
+    max-width: 700px;
+    margin: 0 auto 28px;
+    color: #d1d5db;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.promo-price {
+    margin: 28px auto 10px;
+    font-size: 20px;
+}
+
+.promo-price strong {
+    display: block;
+    font-size: 25px;
+}
+
+.promo-price span {
+    display: block;
+    margin-top: 5px;
+    color: #d1d5db;
+    font-size: 14px;
+}
+
+.promo-renewal {
+    display: inline-block;
+    margin: 10px 0 35px;
+    padding: 8px 16px;
+    border-radius: 50px;
+    background: rgba(255,255,255,.1);
+    font-size: 14px;
+}
+
+.promo-benefits {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 25px;
+    max-width: 650px;
+    margin: 0 auto 40px;
+    text-align: left;
+}
+
+.promo-benefits div {
+    padding: 12px 15px;
+    border-radius: 10px;
+    background: rgba(255,255,255,.06);
+    color: #e5e7eb;
+    font-size: 14px;
+}
+
+.promo-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.promo-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 0 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    transition: .25s ease;
+}
+
+.promo-btn:hover {
+    transform: translateY(-2px);
+}
+
+.whatsapp-btn {
+    background: #25D366;
+    color: #ffffff;
+}
+
+.template-btn {
+    background: #ffffff;
+    color: #111827;
+}
+
+.browse-btn {
+    border: 1px solid rgba(255,255,255,.35);
+    background: transparent;
+    color: #ffffff;
+}
+
+.browse-btn:hover {
+    background: rgba(255,255,255,.1);
+}
+
+.promo-note {
+    margin: 28px auto 0;
+    color: #9ca3af;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: #14251e;
+    color: #d2dad5;
+    padding: 55px 0 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 45px;
+}
+
+.footer-brand h3 {
+    font-family: "Playfair Display", serif;
+    color: white;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.footer-brand p {
+    color: #91a098;
+    font-size: 14px;
+    max-width: 400px;
+}
+
+.footer-column h4 {
+    color: white;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-column p,
+.footer-column a {
+    display: block;
+    color: #91a098;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.1);
+    padding: 24px 20px;
+    text-align: center;
+    color: #78867d;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.footer-bottom a {
+    color: #e4bd68;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   FLOATING WHATSAPP
+===================================== */
+
+.floating-whatsapp {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 58px;
+    height: 58px;
+    background: #25D366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    box-shadow: 0 8px 25px rgba(0,0,0,.22);
+    transition: .25s ease;
+}
+
+.floating-whatsapp:hover {
+    transform: scale(1.08);
+}
+
+.floating-whatsapp svg {
+    width: 28px;
+    height: 28px;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 950px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .intro-grid,
+    .stay-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .local-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .hero {
+        min-height: 710px;
+    }
+
+    .hero h1 {
+        font-size: 51px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-btn {
+        text-align: center;
+    }
+
+    .intro,
+    .stay,
+    .features,
+    .gallery,
+    .local,
+    .contact {
+        padding: 70px 0;
+    }
+
+    .intro-image,
+    .stay-image {
+        height: 360px;
+    }
+
+    .features-grid,
+    .local-grid,
+    .promo-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(3, 260px);
+    }
+
+    .gallery-item:first-child {
+        grid-row: auto;
+    }
+
+    .promo-buttons {
+        flex-direction: column;
+    }
+
+    .promo-btn {
+        width: 100%;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .floating-whatsapp {
+        width: 54px;
+        height: 54px;
+        right: 16px;
+        bottom: 16px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- =====================================
+     TECHNIZEN POPUP
+===================================== -->
+
+<div class="website-popup" id="websitePopup">
+
+    <div class="popup-card">
+
+        <div class="popup-logo">T</div>
+
+        <h3>Sample Website Concept</h3>
+
+        <p>
+            This website is a
+            <strong>sample website concept developed by
+            Technizen Solutions</strong>.
+        </p>
+
+        <p>
+            All rights reserved to Technizen Solutions.
+            Want a professional website like this for your business?
+        </p>
+
+        <p>
+            Visit
+            <a href="https://technizen.com.au/" target="_blank">
+                technizen.com.au
+            </a>
+            or explore our website offers.
+        </p>
+
+        <p>
+            WhatsApp:
+            <strong>+61 3 4236 1236</strong>
+        </p>
+
+        <a href="https://technizen.com.au/promo"
+           target="_blank"
+           class="popup-btn">
+            View Website Offers
+        </a>
+
+        <br>
+
+        <button
+            onclick="closePopup()"
+            style="
+                margin-top:15px;
+                border:0;
+                background:none;
+                color:#637067;
+                font-weight:600;
+                cursor:pointer;">
+            Continue to Website
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================
+     HEADER
+===================================== -->
+
+<header>
+
+    <div class="container navbar">
+
+        <a href="#" class="logo">
+
+            <div class="logo-icon">
+                A
+            </div>
+
+            <div class="logo-text">
+                August Moon
+            </div>
+
+        </a>
+
+
+        <nav class="nav-links">
+
+            <a href="#about">About</a>
+
+            <a href="#stay">Stay</a>
+
+            <a href="#features">Facilities</a>
+
+            <a href="#explore">Explore</a>
+
+            <a href="#contact">Contact</a>
+
+            <a href="#contact" class="nav-cta">
+                Find Us
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================
+     HERO
+===================================== -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                South Innisfail · Queensland
+            </div>
+
+            <h1>
+                Slow Down.<br>
+                Stay Awhile.<br>
+                <span>Explore More.</span>
+            </h1>
+
+            <p>
+                A relaxed tropical accommodation destination on the
+                Bruce Highway, surrounded by the natural beauty of
+                Queensland's Cassowary Coast.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#stay"
+                   class="hero-btn hero-primary">
+                    Discover Your Stay
+                </a>
+
+                <a href="#contact"
+                   class="hero-btn hero-secondary">
+                    Plan Your Visit
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     ABOUT
+===================================== -->
+
+<section class="intro" id="about">
+
+    <div class="container intro-grid">
+
+        <div class="intro-text">
+
+            <span class="section-label">
+                Welcome To August Moon
+            </span>
+
+            <h2 class="section-title">
+                Your relaxed stop on the Cassowary Coast.
+            </h2>
+
+            <p>
+                August Moon Caravan Park offers travellers a
+                comfortable place to pause, recharge and enjoy
+                the tropical surroundings of Far North Queensland.
+            </p>
+
+            <p>
+                Conveniently located in South Innisfail on the
+                Bruce Highway, it makes a practical base for
+                exploring Innisfail and the surrounding region.
+            </p>
+
+            <p>
+                Whether you're travelling through Queensland,
+                exploring the coast or simply looking for a peaceful
+                place to stay, August Moon welcomes you.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <img
+                class="intro-image"
+                src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=85"
+                alt="Tropical Queensland landscape">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     STAY
+===================================== -->
+
+<section class="stay" id="stay">
+
+    <div class="container stay-grid">
+
+        <div>
+
+            <img
+                class="stay-image"
+                src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=85"
+                alt="Relaxing outdoor accommodation">
+
+        </div>
+
+
+        <div class="stay-content">
+
+            <span class="section-label"
+                  style="color:#edc36e;">
+                A Place To Rest
+            </span>
+
+            <h2 class="section-title">
+                Make yourself comfortable.
+            </h2>
+
+            <p>
+                Travelling long distance? Exploring Far North
+                Queensland? August Moon provides a convenient
+                place to take a break and enjoy a slower pace.
+            </p>
+
+            <p>
+                The surrounding tropical environment gives guests
+                the chance to step away from the road and enjoy
+                the natural character of the Cassowary Coast.
+            </p>
+
+            <div class="stay-highlight">
+
+                <strong>
+                    A relaxed location, a convenient highway stop
+                    and a great base for discovering the region.
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FACILITIES
+===================================== -->
+
+<section class="features" id="features">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                At August Moon
+            </span>
+
+            <h2 class="section-title">
+                Everything you need for a comfortable stop.
+            </h2>
+
+            <p>
+                Designed around the simple things that make a
+                road trip stay easier and more enjoyable.
+            </p>
+
+        </div>
+
+
+        <div class="features-grid">
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    🏕️
+                </div>
+
+                <h3>
+                    Caravan Friendly
+                </h3>
+
+                <p>
+                    A convenient destination for travellers
+                    exploring Queensland by road.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    🌴
+                </div>
+
+                <h3>
+                    Tropical Setting
+                </h3>
+
+                <p>
+                    Enjoy the lush surroundings of the
+                    Cassowary Coast.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    🚗
+                </div>
+
+                <h3>
+                    Easy Access
+                </h3>
+
+                <p>
+                    Conveniently located on the Bruce Highway
+                    near Innisfail.
+                </p>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    🌿
+                </div>
+
+                <h3>
+                    Relaxed Atmosphere
+                </h3>
+
+                <p>
+                    Slow down and enjoy a peaceful break
+                    from the road.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     GALLERY
+===================================== -->
+
+<section class="gallery">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                Queensland Outdoors
+            </span>
+
+            <h2 class="section-title">
+                Tropical surroundings. Open roads. Fresh air.
+            </h2>
+
+            <p>
+                Discover the natural beauty that makes the
+                Cassowary Coast such a special part of Queensland.
+            </p>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=85"
+                    alt="Tropical Queensland landscape">
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=85"
+                    alt="Rainforest">
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=85"
+                    alt="Green forest">
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=85"
+                    alt="Mountain landscape">
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=85"
+                    alt="Nature landscape">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     EXPLORE
+===================================== -->
+
+<section class="local" id="explore">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                Explore The Region
+            </span>
+
+            <h2 class="section-title">
+                Make your stay part of a bigger adventure.
+            </h2>
+
+            <p>
+                Innisfail and the surrounding Cassowary Coast offer
+                rainforest, waterfalls, beaches and plenty of
+                opportunities to explore.
+            </p>
+
+        </div>
+
+
+        <div class="local-grid">
+
+
+            <div class="local-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=85"
+                    alt="Rainforest">
+
+                <div class="local-overlay">
+
+                    <h3>
+                        Tropical Rainforest
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="local-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=1000&q=85"
+                    alt="Waterfall">
+
+                <div class="local-overlay">
+
+                    <h3>
+                        Waterfalls
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="local-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=85"
+                    alt="Tropical beach">
+
+                <div class="local-overlay">
+
+                    <h3>
+                        Tropical Coast
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CTA
+===================================== -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <h2>
+            Your Queensland adventure starts here.
+        </h2>
+
+        <p>
+            Take a break from the road, enjoy the tropical
+            surroundings and make August Moon your next stop.
+        </p>
+
+        <a
+            href="https://www.google.com/maps/place/August+Moon+Caravan+Park/@-17.5556981,146.0360616,16z/data=!4m18!1m8!3m7!1s0x6978dadd8a393d67:0x500eef17f20fa90!2sSouth+Innisfail+QLD+4860,+Australia!3b1!8m2!3d-17.542279!4d146.0325972!16s%2Fg%2F11j0j_pf70!3m8!1s0x6978dab79bf6acd7:0x993dc9d4935f802a!5m2!4m1!1i2!8m2!3d-17.5577161!4d146.0353331!16s%2Fg%2F1v3h_2x3?authuser=0&entry=ttu&g_ep=EgoyMDI2MDIyNC4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            class="cta-btn">
+
+            Get Directions
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CONTACT
+===================================== -->
+
+<section class="contact" id="contact">
+
+    <div class="container contact-grid">
+
+
+        <div>
+
+            <span class="section-label">
+                Find Us
+            </span>
+
+            <h2 class="section-title">
+                Ready to make a stop?
+            </h2>
+
+
+            <div class="contact-info">
+
+
+                <div class="contact-item">
+
+                    <small>
+                        Address
+                    </small>
+
+                    <p>
+                        64174 Bruce Hwy,<br>
+                        Innisfail QLD 4860,<br>
+                        Australia
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <small>
+                        Phone
+                    </small>
+
+                    <p>
+
+                        <a href="tel:+61740632211">
+                            +61 7 4063 2211
+                        </a>
+
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <small>
+                        Location
+                    </small>
+
+                    <p>
+                        South Innisfail, Queensland
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <small>
+                        Directions
+                    </small>
+
+                    <p>
+
+                        <a
+                            href="https://www.google.com/maps/place/August+Moon+Caravan+Park/@-17.5556981,146.0360616,16z/data=!4m18!1m8!3m7!1s0x6978dadd8a393d67:0x500eef17f20fa90!2sSouth+Innisfail+QLD+4860,+Australia!3b1!8m2!3d-17.542279!4d146.0325972!16s%2Fg%2F11j0j_pf70!3m8!1s0x6978dab79bf6acd7:0x993dc9d4935f802a!5m2!4m1!1i2!8m2!3d-17.5577161!4d146.0353331!16s%2Fg%2F1v3h_2x3?authuser=0&entry=ttu&g_ep=EgoyMDI2MDIyNC4wIKXMDSoASAFQAw%3D%3D"
+                            target="_blank">
+
+                            Open Google Maps →
+
+                        </a>
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <div class="map-container">
+
+            <iframe
+                src="https://www.google.com/maps?q=August%20Moon%20Caravan%20Park%2C%2064174%20Bruce%20Hwy%2C%20Innisfail%20QLD%204860&output=embed"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     TECHNIZEN PROMOTION
+===================================== -->
+
+<section class="technizen-promo" id="build-website">
+
+    <div class="promo-container">
+
+        <span class="promo-label">
+            WEBSITE FOR YOUR BUSINESS
+        </span>
+
+
+        <h2>
+            LOVE THIS WEBSITE?
+        </h2>
+
+
+        <p class="promo-heading">
+            We Can Build A Similar Or Even Better Website For You.
+        </p>
+
+
+        <p class="promo-description">
+            Get your own professional website with a custom domain like
+            <strong>yourbusiness.com.au</strong> and start building your
+            online presence today.
+        </p>
+
+
+        <div class="promo-price">
+
+            <strong>
+                Single page website starting A$299
+            </strong>
+
+            <span>
+                for the first year
+            </span>
+
+        </div>
+
+
+        <div class="promo-renewal">
+
+            Renewal <strong>60% OFF</strong>
+
+        </div>
+
+
+        <div class="promo-benefits">
+
+            <div>
+                ✓ Own Domain
+            </div>
+
+            <div>
+                ✓ Brand Protection
+            </div>
+
+            <div>
+                ✓ 24×7 Online Availability
+            </div>
+
+            <div>
+                ✓ Booking & Enquiry Management
+            </div>
+
+            <div>
+                ✓ Better Online Visibility
+            </div>
+
+            <div>
+                ✓ Mobile-Friendly Design
+            </div>
+
+            <div>
+                ✓ More Customer Enquiries
+            </div>
+
+            <div>
+                ✓ Professional Business Presence
+            </div>
+
+        </div>
+
+
+        <div class="promo-buttons">
+
+
+            <a
+                href="https://wa.me/61342361236"
+                class="promo-btn whatsapp-btn"
+                target="_blank">
+
+                BUILD MY WEBSITE
+
+            </a>
+
+
+            <a
+                href="https://technizen.com.au/pay299"
+                class="promo-btn template-btn"
+                target="_blank">
+
+                Get this template
+
+            </a>
+
+
+            <a
+                href="https://technizen.com.au/promo"
+                class="promo-btn browse-btn"
+                target="_blank">
+
+                Browse other templates
+
+            </a>
+
+
+        </div>
+
+
+        <p class="promo-note">
+
+            Have a different idea? We can create a completely custom
+            website tailored to your business.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+    <div class="container footer-grid">
+
+
+        <div class="footer-brand">
+
+            <h3>
+                August Moon
+            </h3>
+
+            <p>
+                A relaxed caravan park and accommodation destination
+                in South Innisfail, Queensland.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                Explore
+            </h4>
+
+            <a href="#about">
+                About
+            </a>
+
+            <a href="#stay">
+                Stay
+            </a>
+
+            <a href="#features">
+                Facilities
+            </a>
+
+            <a href="#explore">
+                Explore
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                Contact
+            </h4>
+
+            <p>
+                64174 Bruce Hwy,
+                Innisfail QLD 4860
+            </p>
+
+            <a href="tel:+61740632211">
+                +61 7 4063 2211
+            </a>
+
+            <a
+                href="https://www.google.com/maps/place/August+Moon+Caravan+Park/@-17.5556981,146.0360616,16z/data=!4m18!1m8!3m7!1s0x6978dadd8a393d67:0x500eef17f20fa90!2sSouth+Innisfail+QLD+4860,+Australia!3b1!8m2!3d-17.542279!4d146.0325972!16s%2Fg%2F11j0j_pf70!3m8!1s0x6978dab79bf6acd7:0x993dc9d4935f802a!5m2!4m1!1i2!8m2!3d-17.5577161!4d146.0353331!16s%2Fg%2F1v3h_2x3?authuser=0&entry=ttu&g_ep=EgoyMDI2MDIyNC4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank">
+
+                Google Maps
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="footer-bottom" id="r5i6yl">
+
+        This sample website was developed by
+        <a href="https://technizen.in/">
+            Technizen Solutions
+        </a>.
+
+        <br><br>
+
+        Want a website like this for your business?
+        Contact Technizen Solutions.
+
+        <br><br>
+
+        © 2026 Technizen Solutions · Sample Website Concept
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================
+     FLOATING WHATSAPP
+===================================== -->
+
+<a
+    href="https://wa.me/61342361236"
+    class="floating-whatsapp"
+    target="_blank"
+    aria-label="Contact Technizen Solutions on WhatsApp">
+
+    <svg
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        xmlns="http://www.w3.org/2000/svg">
+
+        <path d="M20.52 3.48A11.82 11.82 0 0012.04 0C5.5 0 .18 5.32.18 11.86c0 2.09.55 4.13 1.6 5.92L.1 24l6.36-1.67a11.83 11.83 0 005.57 1.42h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.14-3.38-8.41zM12.04 21.7h-.01a9.82 9.82 0 01-5.01-1.37l-.36-.21-3.77.99 1.01-3.68-.23-.38a9.82 9.82 0 01-1.51-5.19C2.16 6.43 6.59 2 12.04 2a9.77 9.77 0 016.95 2.88 9.78 9.78 0 012.88 6.96c0 5.45-4.43 9.86-9.83 9.86zm5.4-7.39c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.46s1.06 2.86 1.21 3.06c.15.2 2.09 3.19 5.07 4.47.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+
+    </svg>
+
+</a>
+
+
+<script>
+
+function closePopup() {
+    document.getElementById("websitePopup").style.display = "none";
+}
+
+window.addEventListener("load", function() {
+    document.getElementById("websitePopup").style.display = "flex";
+});
+
+</script>
+
+</body>
+</html>
